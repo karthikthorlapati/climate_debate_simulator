@@ -1,0 +1,20 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Docker volumes (Don't commit 5GB of model data!)
+ollama_data/
+OllamaModels/
+
+# Environment variables (Sensitive info)
+.env
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
